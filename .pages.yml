@@ -1,0 +1,76 @@
+# Pages CMS configuration (sketch: verify field types against the current Pages CMS docs before first use)
+media:
+  input: public
+  output: /
+content:
+  - name: settings
+    label: Site settings
+    type: file
+    path: content/settings.json
+    fields:
+      - { name: name, label: Name, type: string }
+      - { name: title, label: Title, type: string }
+      - { name: location, label: Location, type: string }
+      - { name: heroIntro, label: Hero intro, type: text }
+      - { name: experienceYears, label: Years of experience, type: string }
+      - { name: availability, label: Availability, type: string }
+      - { name: availabilityNote, label: Availability note, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: whatsappUrl, label: WhatsApp link, type: string }
+      - { name: cvFile, label: CV file path, type: string }
+      - { name: portrait, label: Portrait path, type: string }
+      - { name: description, label: Site description, type: text }
+      - name: socials
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: href, label: URL, type: string }
+          - { name: handle, label: Handle, type: string }
+  - name: projects
+    label: Projects
+    type: collection
+    path: content/projects
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: url, label: Live URL, type: string }
+      - { name: category, label: Category, type: string }
+      - { name: location, label: Location, type: string }
+      - { name: summary, label: Summary, type: text }
+      - { name: role, label: Role, type: string }
+      - { name: year, label: Year, type: string }
+      - { name: featured, label: Featured on Home, type: boolean }
+      - { name: order, label: Order, type: number }
+      - { name: status, label: Status, type: select, options: { values: [draft, published] } }
+      - { name: desktopImage, label: Desktop screenshot, type: image }
+      - { name: mobileImage, label: Mobile screenshot, type: image }
+      - { name: body, label: Case study, type: rich-text }
+  - name: articles
+    label: Articles
+    type: collection
+    path: content/articles
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Title, type: string }
+      - { name: category, label: Category, type: string }
+      - { name: excerpt, label: Excerpt, type: text }
+      - { name: publishedAt, label: Published date (YYYY-MM-DD), type: string }
+      - { name: featured, label: Featured, type: boolean }
+      - { name: status, label: Status, type: select, options: { values: [draft, published] } }
+      - { name: sample, label: Sample article (shows a Sample label), type: boolean }
+      - { name: body, label: Body, type: rich-text }
+  - name: experience
+    label: Experience
+    type: collection
+    path: content/experience
+    format: yaml-frontmatter
+    fields:
+      - { name: company, label: Company, type: string }
+      - { name: position, label: Position, type: string }
+      - { name: type, label: Type, type: string }
+      - { name: start, label: Start (YYYY-MM), type: string }
+      - { name: end, label: End (YYYY-MM, blank = present), type: string }
+      - { name: order, label: Order, type: number }
+      - { name: body, label: Summary, type: rich-text }

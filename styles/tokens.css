@@ -1,0 +1,33 @@
+/* Design tokens ported from the approved prototype (v9). Dark-first, light on request or system setting. */
+:root {
+  --bg: #061014; --bg2: #0c1a1f; --bg3: #13262c; --fg: #eef1ec; --mute: #9fb0ae;
+  --line: rgba(238, 241, 236, 0.14);
+  --ad: #ffb23e; --al: #a84c00; --accent: var(--ad); --accent-ink: #1a1000; --ok: #7fd1a8;
+  --g1: #0e8f8c; --g2: #ff8a2b; --g3: #1b4f9c; --ga: 0.5; --vig: rgba(0, 0, 0, 0.5);
+  --glass: rgba(255, 255, 255, 0.055); --glass-b: rgba(255, 255, 255, 0.15);
+  --hi: rgba(255, 255, 255, 0.2); --shadow: rgba(0, 0, 0, 0.55);
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme='dark']) {
+    --bg: #ede9df; --bg2: #e2ddd0; --bg3: #d6d0c1; --fg: #0b1a1d; --mute: #475759;
+    --line: rgba(11, 26, 29, 0.2); --accent: var(--al); --accent-ink: #fff; --ok: #1d7a55;
+    --ga: 0.4; --vig: rgba(70, 45, 20, 0.18);
+    --glass: rgba(255, 255, 255, 0.5); --glass-b: rgba(255, 255, 255, 0.75);
+    --hi: rgba(255, 255, 255, 0.95); --shadow: rgba(60, 40, 20, 0.28);
+    color-scheme: light;
+  }
+}
+:root[data-theme='light'] {
+  --bg: #ede9df; --bg2: #e2ddd0; --bg3: #d6d0c1; --fg: #0b1a1d; --mute: #475759;
+  --line: rgba(11, 26, 29, 0.2); --accent: var(--al); --accent-ink: #fff; --ok: #1d7a55;
+  --ga: 0.4; --vig: rgba(70, 45, 20, 0.18);
+  --glass: rgba(255, 255, 255, 0.5); --glass-b: rgba(255, 255, 255, 0.75);
+  --hi: rgba(255, 255, 255, 0.95); --shadow: rgba(60, 40, 20, 0.28);
+  color-scheme: light;
+}
+/* Colour grades change the accent and the ambient light only */
+:root[data-grade='ember'] { --ad: #ff6a4d; --al: #b8321a; --g1: #c2371a; --g2: #ff9a3c; --g3: #14565e; }
+:root[data-grade='glacier'] { --ad: #7fe0f5; --al: #0b6a86; --g1: #1e6bde; --g2: #35d0e8; --g3: #0b3a6e; }
+:root[data-grade='moss'] { --ad: #c3f060; --al: #456800; --g1: #2e9b57; --g2: #c3f060; --g3: #0e5f5a; }

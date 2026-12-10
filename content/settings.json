@@ -1,0 +1,51 @@
+{
+  "name": "Ramil Rahman",
+  "title": "Full-Stack Developer / Web Engineer",
+  "location": "Kerala, India",
+  "timezone": "IST \u00b7 UTC+05:30",
+  "url": "https://ramil.in",
+  "description": "Personal portfolio of Ramil Rahman, a full-stack developer and web engineer from Kerala, India.",
+  "email": "ramilrahmantp@gmail.com",
+  "whatsappUrl": "https://wa.me/918289983347",
+  "availability": "Available 24/7",
+  "availabilityNote": "Open to full-time roles, freelance projects and collaborations.",
+  "experienceYears": "2.5",
+  "heroIntro": "Modern digital experiences that combine thoughtful interfaces, functional engineering and practical technology.",
+  "cvFile": "/Ramil-Rahman-CV.pdf",
+  "portrait": "/ramil-portrait.jpg",
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/ramil-rahman/",
+      "handle": "in/ramil-rahman"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/ramil_rhmn/",
+      "handle": "@ramil_rhmn"
+    },
+    {
+      "label": "X",
+      "href": "https://x.com/ramilrahman",
+      "handle": "@ramilrahman"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Work",
+      "href": "/work"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Writing",
+      "href": "/writing"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ]
+}
